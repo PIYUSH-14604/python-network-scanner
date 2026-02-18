@@ -1,4 +1,13 @@
-# 🚀 Python Network Scanner
+# 🛡 Auto LAN Device Scanner  
+### ARP-Based WiFi Network Discovery Tool (Kali Linux)
+
+![Python](https://img.shields.io/badge/Python-3.x-blue?style=for-the-badge&logo=python)
+![Kali Linux](https://img.shields.io/badge/Platform-Kali_Linux-black?style=for-the-badge&logo=kalilinux)
+![Scapy](https://img.shields.io/badge/Library-Scapy-red?style=for-the-badge)
+![Networking](https://img.shields.io/badge/Domain-Network_Security-green?style=for-the-badge)
+![Status](https://img.shields.io/badge/Project-Active-success?style=for-the-badge)
+
+---
 
 A lightweight ARP-based network discovery tool built in Python for identifying active devices on a local network.
 
